@@ -1,0 +1,1 @@
+You can add employees individually one by one or you cal upload several employees by uploading the payee file.
